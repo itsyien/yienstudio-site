@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Old House | Yien Studio Browser Games</title>
+    <meta name="description" content="Search an unfamiliar apartment building for codes, learn the rules on each floor, and make it downstairs alive. Most of the characters are inspired by memes from Douyin (Chinese TikTok), reimagined for horror." />
+    <meta
+      name="keywords"
+      content="Yien Studio, indie games, PC games, Android apps, Yien Royale, Undead Rush, Lava Parkour, PureFlow Launcher"
+    />
+    <meta name="author" content="Yien Studio" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <link rel="canonical" href="https://yienstudio.net/games/old-house/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yien Studio" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://yienstudio.net/games/old-house/" />
+    <meta property="og:title" content="The Old House | Yien Studio Browser Games" />
+    <meta property="og:description" content="Search an unfamiliar apartment building for codes, learn the rules on each floor, and make it downstairs alive. Most of the characters are inspired by memes from Douyin (Chinese TikTok), reimagined for horror." />
+    <meta property="og:image" content="https://yienstudio.net/games/old-house/cover.webp" />
+    <meta property="og:image:alt" content="Yien Studio emblem" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Old House | Yien Studio Browser Games" />
+    <meta name="twitter:description" content="Search an unfamiliar apartment building for codes, learn the rules on each floor, and make it downstairs alive. Most of the characters are inspired by memes from Douyin (Chinese TikTok), reimagined for horror." />
+    <meta name="twitter:image" content="https://yienstudio.net/games/old-house/cover.webp" />
+
+    <meta name="theme-color" content="#05070d" />
+    <meta name="color-scheme" content="dark" />
+
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #05070d;
+        color: #c8d4e8;
+      }
+      #root {
+        min-height: 100vh;
+      }
+      #adventure-opening { display: none; }
+      html[data-opening] { scrollbar-gutter: stable; }
+      html[data-opening='loading'], html[data-opening='entering'] { overflow: hidden; }
+      html[data-opening='loading'] .studio-home { visibility: hidden; }
+      html[data-opening='loading'] .site-bg { opacity: 0; }
+      html:is([data-opening='loading'],[data-opening='entering']) #adventure-opening {
+        display: block; position: fixed; inset: 0; z-index: 60; overflow: hidden;
+        background: #05070d; pointer-events: none;
+      }
+      html:is([data-opening='loading'],[data-opening='entering']) :is(.opening-copy,.studio-home header,.studio-hero-bottom > span,.cinematic-navigation) { opacity: 0; }
+      .opening-star-layer { position: absolute; inset: -100vh 0 auto; height: 300vh; background-size: 100% 100vh; background-repeat: repeat-y; animation: opening-drift 35s linear infinite; will-change: transform; }
+      @keyframes opening-drift { to { transform: translateY(-100vh); } }
+      html[data-opening='fallback'] #root { animation: opening-fallback 180ms ease-out; }
+      @keyframes opening-fallback { from { opacity: 0; } to { opacity: 1; } }
+      .opening-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    </style>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link
+      rel="preload"
+      as="image"
+      href="/Logos/YienStudio_Horizontal-200.webp"
+      type="image/webp"
+      fetchpriority="high"
+    />
+    <link rel="preload" href="/fonts/oxanium-500-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/geist-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <script id="route-jsonld" type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"The Old House","description":"Search an unfamiliar apartment building for codes, learn the rules on each floor, and make it downstairs alive. Most of the characters are inspired by memes from Douyin (Chinese TikTok), reimagined for horror.","url":"https://yienstudio.net/games/old-house/","image":"https://yienstudio.net/games/old-house/cover.webp","gamePlatform":"WebGL","genre":["First-person horror","Puzzle"],"applicationCategory":"Game","operatingSystem":"Web browser","author":{"@type":"Organization","name":"Yien Studio","url":"https://yienstudio.net"}}</script>
+    <script type="module" crossorigin src="/assets/index-BzQxedjt.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-CKK0OxVB.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DaZG99K6.css">
+  <style id="seo-fallback-style">.seo-fallback{box-sizing:border-box;max-width:70rem;margin:auto;padding:3rem 1.5rem 5rem;color:#e4ebff;font:16px/1.65 system-ui,sans-serif}.seo-fallback h1{font-size:clamp(2rem,6vw,4rem);line-height:1.1}.seo-fallback h2{margin-top:2rem}.seo-fallback a{color:#a5c9ff}.seo-fallback li{margin:.5rem 0}</style>
+  </head>
+  <body>
+    <div id="root"><main class="seo-fallback"><h1>The Old House</h1><p>Search an unfamiliar apartment building for codes, learn the rules on each floor, and make it downstairs alive. Most of the characters are inspired by memes from Douyin (Chinese TikTok), reimagined for horror.</p><p>Platform: WebGL</p><p><strong>Content warning:</strong> May contain jump scares, horror elements, and culturally sensitive references.</p><p><a href="https://itsyien.github.io/oldhouse/">Play in browser</a></p><h2>How to play</h2><ul><li>Open the WebGL build in your browser and select Start game.</li><li>Read the rules on each floor, find the codes, and work your way downstairs.</li></ul><h2>Rules</h2><ul><li>Read and follow the rules for each floor.</li><li>Find the codes to keep moving downstairs.</li></ul><p><a href="/">Yien Studio projects</a></p></main></div>
+    <div id="adventure-opening" aria-live="polite" role="status">
+      <span class="opening-status">Preparing the scene</span>
+      <div class="opening-star-layer"></div><div class="opening-star-layer"></div><div class="opening-star-layer"></div>
+    </div>
+    <script>
+      (() => {
+        const cover = document.getElementById('adventure-opening')
+        let saved
+        try { saved = localStorage.getItem('yien-perf-mode') } catch {}
+        const historyReturn = performance.getEntriesByType('navigation')[0]?.type === 'back_forward'
+        const connection = navigator.connection
+        const slowConnection = connection?.saveData || ['slow-2g', '2g', '3g'].includes(connection?.effectiveType)
+        const forcedImmersive = saved === 'immersive' || saved === 'full' || saved === 'balanced'
+        const autoLite = !forcedImmersive && (!navigator.hardwareConcurrency || navigator.hardwareConcurrency < 8 || !navigator.deviceMemory || navigator.deviceMemory < 8 || slowConnection)
+        if (location.pathname !== '/' || historyReturn || saved === 'lite' || autoLite || matchMedia('(prefers-reduced-motion: reduce), (max-width: 768px), (pointer: coarse)').matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)) { cover.remove(); return }
+        const root = document.getElementById('root')
+        const boot = window.__yienOpening = { state: 'loading', timer: 0, release, fallback }
+        document.documentElement.dataset.opening = 'loading'
+        root.inert = true
+        root.setAttribute('aria-busy', 'true')
+        let seed = 21837
+        const random = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296 }
+        cover.querySelectorAll('.opening-star-layer').forEach((layer, index) => {
+          const points = Array.from({ length: 32 }, () => `radial-gradient(circle at ${random()*100}% ${random()*100}%, rgba(170,201,255,${.3+random()*.5}) 0 ${.45+index*.25}px, transparent ${1+index*.4}px)`)
+          layer.style.backgroundImage = points.join(',')
+          layer.style.animationDuration = `${42-index*9}s`
+        })
+        function release() {
+          clearTimeout(boot.timer)
+          window.removeEventListener('wheel', interrupt)
+          window.removeEventListener('keydown', interrupt)
+          cover.remove()
+        }
+        function fallback() {
+          if (boot.state !== 'loading' && boot.state !== 'entering') return
+          boot.state = 'fallback'
+          document.documentElement.dataset.opening = 'fallback'
+          root.inert = false
+          root.removeAttribute('aria-busy')
+          release()
+          window.dispatchEvent(new Event('yien:opening-fallback'))
+        }
+        function interrupt(event) {
+          if (event.type === 'keydown' && event.key !== 'Escape') return
+          if (boot.state === 'loading') fallback()
+          else if (boot.state === 'entering') {
+            if (event.type === 'wheel') event.preventDefault()
+            window.dispatchEvent(new Event('yien:opening-skip'))
+            if (event.type === 'wheel') {
+              const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? innerHeight : 1
+              window.scrollBy({ top: event.deltaY * unit, behavior: 'instant' })
+            }
+          }
+        }
+        window.addEventListener('wheel', interrupt, { passive: false })
+        window.addEventListener('keydown', interrupt)
+        boot.timer = setTimeout(fallback, 8000)
+      })()
+    </script>
+  </body>
+</html>
